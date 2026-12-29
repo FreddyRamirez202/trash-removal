@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "pattern": "com.dti.",
+      "matchType": "PREFIX",
+      "category": "SILENT_INSTALLER",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Digital Turbine (DT Ignite)",
+      "descEn": "Silent carrier app installer (Digital Turbine / Mobile Services Manager) that downloads promoted apps and games in the background.",
+      "descEs": "Instalador silencioso de operadores (Digital Turbine / Mobile Services Manager) que descarga apps y juegos promocionados en segundo plano."
+    },
+    {
+      "pattern": "com.LogiaGroup.LogiaDeck",
+      "matchType": "EXACT",
+      "category": "SILENT_INSTALLER",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Digital Turbine (LogiaDeck)",
+      "descEn": "Legacy Digital Turbine carrier preload installer that pushes sponsored apps after setup or OTA updates.",
+      "descEs": "Instalador de precarga de operadores (Digital Turbine) que instala apps patrocinadas tras configurar o actualizar el teléfono."
+    },
+    {
+      "pattern": "com.aura.",
+      "matchType": "PREFIX",
+      "category": "SILENT_INSTALLER",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "ironSource Aura / AppCloud",
+      "descEn": "Carrier-partner silent app recommendation and installation engine (ironSource Aura / AppCloud).",
+      "descEs": "Motor silencioso de instalación y recomendaciones de apps de operadores (ironSource Aura / AppCloud)."
+    },
+    {
+      "pattern": "com.ironsource.appcloud.",
+      "matchType": "PREFIX",
+      "category": "SILENT_INSTALLER",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "ironSource AppCloud",
+      "descEn": "Silent bloatware installer bundled by carriers and OEMs to push sponsored apps without explicit consent.",
+      "descEs": "Instalador silencioso incluido por operadores y fabricantes para instalar apps patrocinadas sin tu permiso explícito."
+    },
+    {
+      "pattern": "com.facebook.system",
+      "matchType": "EXACT",
+      "category": "SILENT_INSTALLER",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Meta App Installer",
+      "descEn": "Preloaded background installer that silently updates Meta apps outside Google Play.",
+      "descEs": "Instalador precargado en segundo plano que actualiza apps de Meta fuera de Google Play."
+    },
+    {
+      "pattern": "com.facebook.appmanager",
+      "matchType": "EXACT",
+      "category": "SILENT_INSTALLER",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Meta App Manager",
+      "descEn": "Background stub service bundled by carriers/OEMs to manage Meta preloads and telemetry.",
+      "descEs": "Servicio en segundo plano incluido por operadores/fabricantes para gestionar precargas y telemetría de Meta."
+    },
+    {
+      "pattern": "com.facebook.services",
+      "matchType": "EXACT",
+      "category": "SILENT_INSTALLER",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Meta Services",
+      "descEn": "Preloaded Meta background companion service running even if you do not use Facebook.",
+      "descEs": "Servicio precargado de Meta que corre en segundo plano aunque no uses Facebook."
+    },
+    {
+      "pattern": "com.claro.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro (América Móvil)",
+      "descEn": "Claro carrier preloaded app or promotional service (Claro Video, Claro Música, Claro Juegos, Contenedor).",
+      "descEs": "App o servicio promocional precargado por el operador Claro (Claro Video, Música, Juegos, Contenedor)."
+    },
+    {
+      "pattern": "com.clarocolombia.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Colombia",
+      "descEn": "Claro Colombia carrier container or preloaded operator app (Contenedor, Mi Claro).",
+      "descEs": "Contenedor o app precargada del operador Claro Colombia (Contenedor, Mi Claro)."
+    },
+    {
+      "pattern": "com.clarodrive.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Drive",
+      "descEn": "Claro Drive cloud storage app preloaded by América Móvil / Claro.",
+      "descEs": "App de almacenamiento Claro Drive precargada por el operador Claro."
+    },
+    {
+      "pattern": "com.claropayco.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Pay",
+      "descEn": "Claro Pay carrier wallet app preloaded by the operator.",
+      "descEs": "Billetera Claro Pay precargada por el operador."
+    },
+    {
+      "pattern": "com.clarovideo.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Video",
+      "descEn": "Claro Video streaming app preloaded by the operator.",
+      "descEs": "App de streaming Claro Video precargada por el operador."
+    },
+    {
+      "pattern": "com.claromusica.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Música",
+      "descEn": "Claro Música streaming app preloaded by the operator.",
+      "descEs": "App Claro Música precargada por el operador."
+    },
+    {
+      "pattern": "com.claroargentina.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Argentina",
+      "descEn": "Claro Argentina carrier preloaded app or promotional container.",
+      "descEs": "App o contenedor promocional precargado por Claro Argentina."
+    },
+    {
+      "pattern": "com.clarochile.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Chile",
+      "descEn": "Claro Chile carrier preloaded app or promotional container.",
+      "descEs": "App o contenedor promocional precargado por Claro Chile."
+    },
+    {
+      "pattern": "com.claroperu.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Perú",
+      "descEn": "Claro Perú carrier preloaded app or promotional container.",
+      "descEs": "App o contenedor promocional precargado por Claro Perú."
+    },
+    {
+      "pattern": "com.claroecuador.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Ecuador",
+      "descEn": "Claro Ecuador carrier preloaded app or promotional container.",
+      "descEs": "App o contenedor promocional precargado por Claro Ecuador."
+    },
+    {
+      "pattern": "com.clarobrasil.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Claro Brasil",
+      "descEn": "Claro Brasil carrier preloaded app or promotional container.",
+      "descEs": "App o contenedor promocional precargado por Claro Brasil."
+    },
+    {
+      "pattern": "com.movistarco.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Movistar Colombia",
+      "descEn": "Movistar Colombia carrier preloaded app or promotional service.",
+      "descEs": "App o servicio promocional precargado por Movistar Colombia."
+    },
+    {
+      "pattern": "com.tigocolombia.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Tigo Colombia",
+      "descEn": "Tigo Colombia carrier preloaded app or promotional service.",
+      "descEs": "App o servicio promocional precargado por Tigo Colombia."
+    },
+    {
+      "pattern": "com.tigomoney.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Tigo Money",
+      "descEn": "Tigo Money carrier wallet app preloaded by the operator.",
+      "descEs": "Billetera Tigo Money precargada por el operador."
+    },
+    {
+      "pattern": "com.telcel.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Telcel (América Móvil)",
+      "descEn": "Telcel carrier bloatware, store, or promotional service preinstalled by the operator.",
+      "descEs": "Bloatware, tienda o servicio promocional precargado por el operador Telcel."
+    },
+    {
+      "pattern": "com.amx.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "América Móvil (Claro / Telcel)",
+      "descEn": "América Móvil carrier customization app or silent content loader.",
+      "descEs": "App de personalización o cargador de contenido de América Móvil (Claro / Telcel)."
+    },
+    {
+      "pattern": "com.americamovil.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "América Móvil",
+      "descEn": "América Móvil carrier preloaded application.",
+      "descEs": "Aplicación precargada del operador América Móvil."
+    },
+    {
+      "pattern": "com.movistar.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Movistar (Telefónica)",
+      "descEn": "Movistar / Telefónica carrier preloaded app or promotional container.",
+      "descEs": "App precargada o contenedor promocional del operador Movistar / Telefónica."
+    },
+    {
+      "pattern": "com.telefonica.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Telefónica (Movistar / O2 / Vivo)",
+      "descEn": "Telefónica operator telemetry, store, or preinstalled bloatware.",
+      "descEs": "Telemetría, tienda o bloatware precargado por Telefónica."
+    },
+    {
+      "pattern": "com.tigo.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Tigo (Millicom)",
+      "descEn": "Tigo / Millicom carrier preloaded app or background marketing service.",
+      "descEs": "App precargada o servicio promocional del operador Tigo."
+    },
+    {
+      "pattern": "com.entel.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Entel",
+      "descEn": "Entel carrier preloaded app or promotional service.",
+      "descEs": "App o servicio promocional precargado por el operador Entel."
+    },
+    {
+      "pattern": "com.att.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "AT&T",
+      "descEn": "AT&T carrier bloatware, telemetry, or preloaded utility.",
+      "descEs": "Bloatware, telemetría o utilidad precargada por el operador AT&T."
+    },
+    {
+      "pattern": "com.synchronoss.dcs.att.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "AT&T Cloud / Sync",
+      "descEn": "AT&T carrier cloud backup/sync bloatware.",
+      "descEs": "Servicio de nube/sincronización precargado por AT&T."
+    },
+    {
+      "pattern": "com.verizon.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Verizon",
+      "descEn": "Verizon carrier preloaded app, telemetry, or promotional service.",
+      "descEs": "App precargada, telemetría o servicio promocional de Verizon."
+    },
+    {
+      "pattern": "com.vzw.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Verizon (VZW)",
+      "descEn": "Verizon preloaded carrier bloatware or App Manager.",
+      "descEs": "Bloatware o gestor de apps precargado por Verizon."
+    },
+    {
+      "pattern": "com.asurion.android.verizon.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Verizon / Asurion",
+      "descEn": "Carrier-bundled insurance/support bloatware (Asurion).",
+      "descEs": "App promocional de seguro/soporte incluida por el operador (Asurion)."
+    },
+    {
+      "pattern": "com.tmobile.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "T-Mobile",
+      "descEn": "T-Mobile carrier bloatware, diagnostics, or promotional service.",
+      "descEs": "Bloatware, diagnóstico o servicio promocional precargado por T-Mobile."
+    },
+    {
+      "pattern": "com.metropcs.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Metro by T-Mobile",
+      "descEn": "MetroPCS / Metro by T-Mobile carrier preloaded app.",
+      "descEs": "App precargada por el operador Metro by T-Mobile."
+    },
+    {
+      "pattern": "com.cricketwireless.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Cricket Wireless",
+      "descEn": "Cricket Wireless carrier preloaded app or promotional service.",
+      "descEs": "App o servicio promocional precargado por Cricket Wireless."
+    },
+    {
+      "pattern": "com.vodafone.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Vodafone",
+      "descEn": "Vodafone carrier bloatware, app store, or background telemetry.",
+      "descEs": "Bloatware, tienda o telemetría en segundo plano del operador Vodafone."
+    },
+    {
+      "pattern": "com.orange.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Orange",
+      "descEn": "Orange carrier preloaded app or promotional service.",
+      "descEs": "App o servicio promocional precargado por el operador Orange."
+    },
+    {
+      "pattern": "com.sfr.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "SFR",
+      "descEn": "SFR carrier preloaded bloatware.",
+      "descEs": "Bloatware precargado por el operador SFR."
+    },
+    {
+      "pattern": "de.telekom.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Deutsche Telekom",
+      "descEn": "Deutsche Telekom carrier preloaded app or service.",
+      "descEs": "App o servicio precargado por Deutsche Telekom."
+    },
+    {
+      "pattern": "com.swisscom.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Swisscom",
+      "descEn": "Swisscom carrier preloaded bloatware.",
+      "descEs": "Bloatware precargado por Swisscom."
+    },
+    {
+      "pattern": "com.nttdocomo.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "NTT Docomo",
+      "descEn": "NTT Docomo carrier preloaded app or promotional service.",
+      "descEs": "App o servicio promocional precargado por NTT Docomo."
+    },
+    {
+      "pattern": "com.kddi.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "KDDI / au",
+      "descEn": "KDDI / au carrier preloaded app.",
+      "descEs": "App precargada por el operador KDDI / au."
+    },
+    {
+      "pattern": "jp.softbank.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "SoftBank",
+      "descEn": "SoftBank carrier preloaded bloatware.",
+      "descEs": "Bloatware precargado por SoftBank."
+    },
+    {
+      "pattern": "com.skt.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "SK Telecom",
+      "descEn": "SK Telecom carrier preloaded bloatware.",
+      "descEs": "Bloatware precargado por SK Telecom."
+    },
+    {
+      "pattern": "com.kt.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "KT Corporation",
+      "descEn": "KT carrier preloaded bloatware.",
+      "descEs": "Bloatware precargado por KT."
+    },
+    {
+      "pattern": "com.lguplus.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "LG U+",
+      "descEn": "LG U+ carrier preloaded bloatware.",
+      "descEs": "Bloatware precargado por LG U+."
+    },
+    {
+      "pattern": "com.telstra.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Telstra",
+      "descEn": "Telstra carrier preloaded app.",
+      "descEs": "App precargada por el operador Telstra."
+    },
+    {
+      "pattern": "com.jio.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Jio",
+      "descEn": "Jio carrier preloaded app or promotional service.",
+      "descEs": "App o servicio promocional precargado por Jio."
+    },
+    {
+      "pattern": "com.etisalat.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Etisalat / e&",
+      "descEn": "Etisalat carrier preloaded app.",
+      "descEs": "App precargada por el operador Etisalat."
+    },
+    {
+      "pattern": "com.mtn.",
+      "matchType": "PREFIX",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "MTN",
+      "descEn": "MTN carrier preloaded app.",
+      "descEs": "App precargada por el operador MTN."
+    },
+    {
+      "pattern": "com.miui.msa.global",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Xiaomi / Redmi / POCO Ads",
+      "descEn": "MIUI/HyperOS System Ads daemon that serves system-wide promotional ads and tracking.",
+      "descEs": "Servicio de anuncios del sistema MIUI/HyperOS (MSA) que muestra publicidad y recopila telemetría."
+    },
+    {
+      "pattern": "com.miui.analytics",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Xiaomi / Redmi / POCO Telemetry",
+      "descEn": "Xiaomi background analytics and usage telemetry collector.",
+      "descEs": "Recolector de analíticas y telemetría en segundo plano de Xiaomi/Redmi/POCO."
+    },
+    {
+      "pattern": "com.miui.daemon",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Xiaomi Telemetry Daemon",
+      "descEn": "Xiaomi diagnostic and usage reporting daemon.",
+      "descEs": "Demonio de diagnóstico y envío de estadísticas de Xiaomi."
+    },
+    {
+      "pattern": "com.xiaomi.joyose",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "ADVANCED",
+      "recommendedAction": "DISABLE_USER_0",
+      "carrierHint": "Xiaomi Joyose",
+      "descEn": "Xiaomi telemetry and cloud gaming/thermal profiler. Marked Advanced: disabling is safe for daily use, though gaming profiles may change.",
+      "descEs": "Servicio de telemetría y perfiles de juego de Xiaomi. Marcado como Avanzado: desactivarlo es seguro pero puede cambiar perfiles térmicos en juegos."
+    },
+    {
+      "pattern": "com.hihonor.hiview",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Honor Telemetry (HiView)",
+      "descEn": "Honor background diagnostic and telemetry log collector (HiView).",
+      "descEs": "Recolector de telemetría y registros en segundo plano de Honor (HiView)."
+    },
+    {
+      "pattern": "com.hihonor.hiviewtunnel",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Honor Telemetry Tunnel",
+      "descEn": "Honor background telemetry upload tunnel service.",
+      "descEs": "Túnel de envío de telemetría en segundo plano de Honor."
+    },
+    {
+      "pattern": "com.hihonor.awareness",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "ADVANCED",
+      "recommendedAction": "DISABLE_USER_0",
+      "carrierHint": "Honor Awareness",
+      "descEn": "Honor contextual behavior tracking service. Marked Advanced: disabling stops contextual suggestions.",
+      "descEs": "Servicio de seguimiento contextual de Honor. Marcado como Avanzado: desactivarlo detiene sugerencias contextuales."
+    },
+    {
+      "pattern": "com.huawei.hiview",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Huawei / Honor Telemetry",
+      "descEn": "Huawei/Honor background diagnostic and telemetry collector.",
+      "descEs": "Recolector de telemetría y diagnósticos en segundo plano de Huawei/Honor."
+    },
+    {
+      "pattern": "com.huawei.hiviewtunnel",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Huawei / Honor Telemetry Tunnel",
+      "descEn": "Huawei/Honor telemetry upload service.",
+      "descEs": "Servicio de carga de telemetría de Huawei/Honor."
+    },
+    {
+      "pattern": "com.samsung.android.app.omcagent",
+      "matchType": "EXACT",
+      "category": "CARRIER_BLOAT",
+      "riskLevel": "ADVANCED",
+      "recommendedAction": "DISABLE_USER_0",
+      "carrierHint": "Samsung Carrier OMC Agent",
+      "descEn": "Samsung carrier customization agent that downloads operator apps. Recommended to FREEZE (Disable) rather than uninstall to preserve APN/VoLTE.",
+      "descEs": "Agente de personalización de operador de Samsung que instala apps del operador. Se recomienda CONGELAR (Desactivar) en vez de desinstalar para conservar APN/VoLTE."
+    },
+    {
+      "pattern": "com.samsung.android.rubin.app",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Samsung Customization Service",
+      "descEn": "Samsung Customization Service that profiles usage patterns for personalized ads and recommendations.",
+      "descEs": "Servicio de Personalización de Samsung que perfila tu uso para recomendaciones y anuncios."
+    },
+    {
+      "pattern": "com.samsung.android.game.gos",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "ADVANCED",
+      "recommendedAction": "DISABLE_USER_0",
+      "carrierHint": "Samsung Game Optimizing Service",
+      "descEn": "Samsung background throttling/telemetry service for games. Marked Advanced.",
+      "descEs": "Servicio en segundo plano de Samsung para juegos (GOS). Marcado como Avanzado."
+    },
+    {
+      "pattern": "com.motorola.ccc.notification",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Motorola Notifications / Telemetry",
+      "descEn": "Motorola promotional notifications and customer telemetry service.",
+      "descEs": "Servicio de notificaciones promocionales y telemetría de Motorola."
+    },
+    {
+      "pattern": "com.motorola.brapps",
+      "matchType": "EXACT",
+      "category": "CARRIER_PARTNER_APP",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "Motorola Regional Partner Apps",
+      "descEn": "Motorola regional/carrier partner app launcher and promo stub.",
+      "descEs": "Contenedor promocional de apps asociadas de operadores en Motorola."
+    },
+    {
+      "pattern": "com.heytap.mcs",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "OPPO / Realme / OnePlus Push",
+      "descEn": "HeyTap promotional push and telemetry messaging service.",
+      "descEs": "Servicio promocional de notificaciones push y telemetría HeyTap (OPPO/Realme/OnePlus)."
+    },
+    {
+      "pattern": "com.nearme.statistics.rom",
+      "matchType": "EXACT",
+      "category": "OEM_TELEMETRY",
+      "riskLevel": "RECOMMENDED",
+      "recommendedAction": "UNINSTALL_USER_0",
+      "carrierHint": "OPPO / Realme Telemetry",
+      "descEn": "Background usage statistics and telemetry collector.",
+      "descEs": "Recolector de estadísticas y telemetría en segundo plano."
+    }
+  ]
+}

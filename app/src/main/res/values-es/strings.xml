@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trash Removal</string>
+    <string name="app_tagline">Limpiador open-source de basura y telemetría de operadores</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_scan">Limpiar</string>
+    <string name="nav_history">Protegidos</string>
+
+    <string name="status_shizuku_ready">Shizuku Activo (Seguro sin Root)</string>
+    <string name="status_root_ready">Root Activo (Auto-Persistencia Activa)</string>
+    <string name="status_shizuku_perm">Falta permiso de Shizuku</string>
+    <string name="status_shizuku_stopped">Shizuku instalado — Sin iniciar</string>
+    <string name="status_shizuku_missing">Configuración inicial: Instala Shizuku</string>
+
+    <string name="btn_grant_shizuku">Conceder permiso a Shizuku</string>
+    <string name="btn_refresh_status">Actualizar estado</string>
+    <string name="btn_enable_root">Activar modo Root (Opcional)</string>
+    <string name="btn_scan_device">Escanear basura y telemetría</string>
+    <string name="btn_rescan">Re-escanear</string>
+
+    <string name="setup_guide_title">Cómo activar Shizuku (Sin Root y sin tocar el OS)</string>
+    <string name="setup_guide_steps">1. Descarga e instala Shizuku desde una de las fuentes oficiales abajo.\n2. Abre Shizuku → Emparejamiento → Activa Opciones de desarrollador → Depuración inalámbrica → Vincular con código.\n3. Ingresa el código de 6 dígitos en la notificación de Shizuku y pulsa Iniciar.\n4. En Xiaomi / Redmi / POCO: activa también \"Depuración USB (Ajustes de seguridad)\".\n5. En Honor / Huawei: activa \"Permitir depuración ADB en modo solo carga\" para que Shizuku no se cierre al desconectar el cable USB.\n6. Vuelve aquí, pulsa Conceder permiso y Actualizar estado.</string>
+    <string name="btn_toggle_guide_show">Ver guía paso a paso</string>
+    <string name="btn_toggle_guide_hide">Ocultar guía</string>
+    <string name="shizuku_download_label">Descargar Shizuku (Fuentes oficiales):</string>
+    <string name="btn_shizuku_site">Sitio oficial</string>
+    <string name="btn_shizuku_play">Google Play</string>
+    <string name="btn_shizuku_github">Repo GitHub</string>
+    <string name="error_no_browser">No se encontró un navegador o tienda para abrir el enlace.</string>
+
+    <string name="watchdog_title">Guardián de Persistencia Activo</string>
+    <string name="watchdog_desc">Vigila reinicios, parches de seguridad y actualizaciones OTA. El sistema operativo base está bloqueado e intacto. Solo un formateo de fábrica restaura las particiones.</string>
+    <string name="watchdog_drift_banner">Una actualización reactivó %1$d paquete(s) basura que ya habías eliminado.</string>
+    <string name="watchdog_reclean_now">Re-limpiar ahora</string>
+
+    <string name="watchdog_channel_name">Guardián de Persistencia</string>
+    <string name="watchdog_channel_desc">Avisa si una actualización OTA o de operador reactiva basura eliminada.</string>
+    <string name="watchdog_notif_title">Basura reactivada tras actualización</string>
+    <string name="watchdog_notif_body">Una actualización restauró %1$d paquete(s) eliminado(s). Toca para re-limpiar en 1 toque.</string>
+
+    <string name="scan_summary_title">Basura de operador y telemetría detectada</string>
+    <string name="scan_carrier_detected">SIM / Operador activo: %1$s</string>
+    <string name="scan_none_found">¡Tu teléfono está súper limpio! No se detectó basura de operador ni telemetría conocida.</string>
+
+    <string name="filter_all">Todo</string>
+    <string name="filter_carrier">Operadores</string>
+    <string name="filter_installers">Instaladores</string>
+    <string name="filter_telemetry">Telemetría</string>
+
+    <string name="badge_recommended">Recomendado</string>
+    <string name="badge_advanced">Avanzado</string>
+    <string name="action_uninstall">Eliminar (Usuario 0)</string>
+    <string name="action_disable">Congelar (Desactivar)</string>
+    <string name="action_restrict">Restringir fondo</string>
+
+    <string name="decision_title">Elige qué deseas hacer</string>
+    <string name="decision_remove_all">Quitar toda la basura recomendada (%1$d)</string>
+    <string name="decision_customize">Quitar seleccionados y mantener el resto (%1$d)</string>
+    <string name="decision_do_nothing">No quitar nada — Dejar teléfono sin cambios</string>
+
+    <string name="advanced_warning_title">Paquete Avanzado seleccionado</string>
+    <string name="advanced_warning_body">Seleccionaste %1$d paquete(s) Avanzado(s) o detectado(s) por heurística. Se congelarán de forma segura para que puedas restaurarlos en 1 toque si lo necesitas. ¿Continuar?</string>
+    <string name="btn_confirm">Confirmar y limpiar</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <string name="do_nothing_title">Sin cambios aplicados</string>
+    <string name="do_nothing_body">Elegiste no eliminar nada. Tu dispositivo sigue intacto, con %1$d servicio(s) de operador/telemetría activos en segundo plano. Puedes volver y limpiar cuando quieras.</string>
+    <string name="btn_back_home">Volver al inicio</string>
+
+    <string name="cleaning_title">Limpiando en tiempo real…</string>
+    <string name="cleaning_done_title">¡Limpieza completada!</string>
+    <string name="cleaning_summary">%1$d limpiados • %2$d con error • Protegidos por Guardián</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_working">Limpiando…</string>
+    <string name="status_cleaned">Eliminado</string>
+    <string name="status_failed">Error</string>
+
+    <string name="history_title">Eliminados y protegidos</string>
+    <string name="history_subtitle">Marca los paquetes que quieras recuperar por partes o deshaz todo de una vez si llegas a necesitar algo.</string>
+    <string name="history_empty">Aún no has eliminado ningún paquete. Todo lo que quites aparecerá aquí para deshacer por partes o en totalidad.</string>
+    <string name="btn_restore">Restaurar</string>
+    <string name="btn_restore_all">Deshacer y restaurar todo (%1$d)</string>
+    <string name="btn_restore_selected">Restaurar seleccionados (%1$d)</string>
+    <string name="btn_select_all">Marcar todo</string>
+    <string name="btn_clear_selection">Limpiar</string>
+    <string name="restoring_title">Restaurando en tiempo real…</string>
+    <string name="restoring_done_title">¡Restauración completada!</string>
+    <string name="restoring_summary">%1$d restaurados • %2$d con error</string>
+    <string name="restored_toast">Restaurado %1$s</string>
+    <string name="search_placeholder">Buscar paquete u operador…</string>
+</resources>

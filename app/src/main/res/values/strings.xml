@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trash Removal</string>
+    <string name="app_tagline">Open-source carrier bloat &amp; telemetry cleaner</string>
+    <string name="nav_home">Overview</string>
+    <string name="nav_scan">Cleaner</string>
+    <string name="nav_history">Protected</string>
+
+    <string name="status_shizuku_ready">Shizuku Active (Safe Non-Root)</string>
+    <string name="status_root_ready">Root Active (Auto-Persistence Enabled)</string>
+    <string name="status_shizuku_perm">Shizuku Permission Required</string>
+    <string name="status_shizuku_stopped">Shizuku Installed — Not Running</string>
+    <string name="status_shizuku_missing">Setup Required: Install Shizuku</string>
+
+    <string name="btn_grant_shizuku">Grant Shizuku Permission</string>
+    <string name="btn_refresh_status">Refresh Status</string>
+    <string name="btn_enable_root">Enable Root Boost (Optional)</string>
+    <string name="btn_scan_device">Scan Device for Bloat &amp; Telemetry</string>
+    <string name="btn_rescan">Rescan</string>
+
+    <string name="setup_guide_title">How to activate Shizuku (No Root, No OS Modification)</string>
+    <string name="setup_guide_steps">1. Download &amp; install Shizuku from an official source below.\n2. Open Shizuku → Pairing → Enable Developer Options → Wireless Debugging → Pair device with pairing code.\n3. Enter the 6-digit code in Shizuku\'s notification, then tap Start.\n4. Xiaomi / Redmi / POCO tip: also enable \"USB Debugging (Security settings)\".\n5. Honor / Huawei tip: enable \"Allow ADB debugging in charge only mode\" so Shizuku stays active after unplugging USB.\n6. Return here, tap Grant Shizuku Permission, and Refresh Status.</string>
+    <string name="btn_toggle_guide_show">Show Step-by-Step Guide</string>
+    <string name="btn_toggle_guide_hide">Hide Guide</string>
+    <string name="shizuku_download_label">Download Shizuku (Official sources):</string>
+    <string name="btn_shizuku_site">Official Site</string>
+    <string name="btn_shizuku_play">Google Play</string>
+    <string name="btn_shizuku_github">GitHub Repo</string>
+    <string name="error_no_browser">No browser or store app found to open link.</string>
+
+    <string name="watchdog_title">Persistence Watchdog Active</string>
+    <string name="watchdog_desc">Monitors reboots, security patches &amp; OTA updates. Core OS packages are strictly locked and untouched. Only a factory reset restores stock partitions.</string>
+    <string name="watchdog_drift_banner">%1$d previously removed package(s) were reactivated by a system/carrier update.</string>
+    <string name="watchdog_reclean_now">Re-clean Now</string>
+
+    <string name="watchdog_channel_name">Persistence Watchdog</string>
+    <string name="watchdog_channel_desc">Alerts when an OTA or carrier update reactivates removed bloatware.</string>
+    <string name="watchdog_notif_title">Bloatware Reactivated After Update</string>
+    <string name="watchdog_notif_body">System/carrier update restored %1$d removed package(s). Tap to re-clean in 1 tap.</string>
+
+    <string name="scan_summary_title">Detected Carrier Bloat &amp; Telemetry</string>
+    <string name="scan_carrier_detected">Active SIM / Carrier: %1$s</string>
+    <string name="scan_none_found">Your device looks super clean! No known carrier bloatware or telemetry detected.</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_carrier">Carriers</string>
+    <string name="filter_installers">Installers</string>
+    <string name="filter_telemetry">Telemetry</string>
+
+    <string name="badge_recommended">Recommended</string>
+    <string name="badge_advanced">Advanced</string>
+    <string name="action_uninstall">Remove (User 0)</string>
+    <string name="action_disable">Freeze (Disable)</string>
+    <string name="action_restrict">Restrict Background</string>
+
+    <string name="decision_title">Choose what you want to do</string>
+    <string name="decision_remove_all">Remove All Recommended Trash (%1$d)</string>
+    <string name="decision_customize">Remove Selected &amp; Keep the Rest (%1$d)</string>
+    <string name="decision_do_nothing">Do Nothing — Keep Device Untouched</string>
+
+    <string name="advanced_warning_title">Advanced Package Selected</string>
+    <string name="advanced_warning_body">You selected %1$d Advanced or heuristic-detected item(s). They will be frozen safely so you can restore them in 1 tap if needed. Continue?</string>
+    <string name="btn_confirm">Confirm &amp; Clean</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="do_nothing_title">No Changes Made</string>
+    <string name="do_nothing_body">You chose not to remove anything. Your device remains completely untouched, with %1$d carrier/telemetry item(s) still active in the background. You can come back and clean anytime.</string>
+    <string name="btn_back_home">Back to Overview</string>
+
+    <string name="cleaning_title">Cleaning in Progress…</string>
+    <string name="cleaning_done_title">Cleaning Complete!</string>
+    <string name="cleaning_summary">%1$d cleaned • %2$d failed • Protected by Watchdog</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_working">Cleaning…</string>
+    <string name="status_cleaned">Cleaned</string>
+    <string name="status_failed">Failed</string>
+
+    <string name="history_title">Removed &amp; Watchdog Protected</string>
+    <string name="history_subtitle">Select individual apps or restore everything at once if you ever need a service back.</string>
+    <string name="history_empty">No packages have been removed yet. Everything you remove appears here with full or selective undo.</string>
+    <string name="btn_restore">Restore</string>
+    <string name="btn_restore_all">Undo &amp; Restore All (%1$d)</string>
+    <string name="btn_restore_selected">Restore Selected (%1$d)</string>
+    <string name="btn_select_all">Select All</string>
+    <string name="btn_clear_selection">Clear</string>
+    <string name="restoring_title">Restoring in Progress…</string>
+    <string name="restoring_done_title">Restore Complete!</string>
+    <string name="restoring_summary">%1$d restored • %2$d failed</string>
+    <string name="restored_toast">Restored %1$s</string>
+    <string name="search_placeholder">Search package or carrier…</string>
+</resources>
